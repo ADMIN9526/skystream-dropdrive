@@ -1,0 +1,19 @@
+[
+  {
+    "packageName": "com.admin9526.dropdrive.dropdrive",
+    "name": "DropDrive",
+    "version": 1,
+    "baseUrl": "https://dropdrive.rip",
+    "description": "DropDrive plugin (Sky Gen 2)",
+    "authors": [
+      "ADMIN"
+    ],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "Others"
+    ],
+    "url": "https://raw.githubusercontent.com/ADMIN9526/skystream-dropdrive/main/dist/com.admin9526.dropdrive.dropdrive.sky"
+  }
+]
