@@ -1,0 +1,13 @@
+{
+  "name": "skystream-dropdrive",
+  "version": "1.0.0",
+  "description": "DropDrive account browser and video player",
+  "private": true,
+  "scripts": {
+    "deploy": "skystream deploy -u https://raw.githubusercontent.com/ADMIN9526/skystream-dropdrive/main/"
+  },
+  "devDependencies": {
+    "skystream-extractors": "latest"
+  }
+}
+

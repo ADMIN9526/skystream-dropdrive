@@ -1,0 +1,9 @@
+{
+  "name": "skystream-dropdrive",
+  "packageName": "com.admin9526.dropdrive",
+  "description": "DropDrive account browser and video player",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ADMIN9526/skystream-dropdrive/main/dist/plugins.json"
+  ]
+}
