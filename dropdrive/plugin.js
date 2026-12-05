@@ -100,19 +100,33 @@
     }
 
     function createItem(file) {
-        return new MultimediaItem({
-            title: file.name,
-            url: "dropdrive://" + file.shortCode,
-            posterUrl: file.thumbnailUrl ||
-                "https://placehold.co/400x600.png?text=DropDrive",
-            type: "movie",
-            description:
-                "DropDrive Video\n" +
-                "Size: " + file.size + " bytes\n" +
-                "Format: " + (file.mimeType || "Unknown") + "\n" +
-                "Server: " + (file.serverName || "DropDrive"),
-        });
-    }
+        function createItem(file) {
+    const poster = file.thumbnailUrl ||
+        "https://placehold.co/400x600.png?text=DropDrive";
+
+    const episodeUrl = "dropdrive://" + file.shortCode;
+
+    const episode = new Episode({
+        name: file.name || "Video",
+        season: 1,
+        episode: 1,
+        url: episodeUrl,
+        posterUrl: poster
+    });
+
+    return new MultimediaItem({
+        title: file.name,
+        url: episodeUrl,
+        posterUrl: poster,
+        type: "movie",
+        description:
+            "DropDrive Video\n" +
+            "Size: " + file.size + " bytes\n" +
+            "Format: " + (file.mimeType || "Unknown") + "\n" +
+            "Server: " + (file.serverName || "DropDrive"),
+        episodes: [episode]
+    });
+}    }
 
     async function verifyDownload(shortCode) {
         const pageUrl = BASE_URL + "/d/" + shortCode;
