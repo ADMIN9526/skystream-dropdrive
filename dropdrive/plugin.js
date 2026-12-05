@@ -111,7 +111,6 @@
                 "Size: " + file.size + " bytes\n" +
                 "Format: " + (file.mimeType || "Unknown") + "\n" +
                 "Server: " + (file.serverName || "DropDrive"),
-            playbackPolicy: "none"
         });
     }
 
